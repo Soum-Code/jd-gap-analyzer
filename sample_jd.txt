@@ -1,0 +1,32 @@
+Job Title: Junior AI/ML Engineer
+Company: TechPulse AI (Mid-size Startup)
+Location: Remote / Bangalore, India
+
+About the Role:
+We are looking for a highly motivated Junior AI/ML Engineer to join our core product team. You will work on building and deploying scalable machine learning models that power our predictive analytics platform.
+
+Responsibilities:
+- Build and maintain ML pipelines using Python and Scikit-learn.
+- Design and implement deep learning models using PyTorch or TensorFlow.
+- Perform exploratory data analysis (EDA) using Pandas and NumPy.
+- Deploy models as REST APIs using FastAPI or Flask.
+- Collaborate with the data engineering team to optimize SQL queries.
+- Version control code using Git and manage deployments with Docker.
+- Monitor model performance using tools like Prometheus and Grafana.
+
+Requirements:
+1. Strong proficiency in Python 3.x.
+2. Experience with Machine Learning frameworks: Scikit-learn, XGBoost.
+3. Knowledge of Deep Learning: PyTorch, TensorFlow, CNNs, LSTMs.
+4. Data manipulation and visualization: Pandas, Matplotlib, Seaborn.
+5. Natural Language Processing (NLP): HuggingFace, Transformers, NLTK.
+6. Backend experience: FastAPI, REST APIs.
+7. Databases: SQL (PostgreSQL), NoSQL (MongoDB).
+8. Tools: Git, Docker, Kubernetes (plus), Jupyter Notebooks.
+9. Cloud: AWS (Sagemaker, S3) or Google Cloud Platform (GCP).
+10. Theoretical knowledge of Statistics, Probability, and Linear Algebra.
+
+Preferred Qualifications:
+- Familiarity with MLOps principles.
+- Experience with Large Language Models (LLMs) and LangChain.
+- Contribution to open-source projects or Kaggle competitions.

@@ -1,0 +1,42 @@
+ARIYAN REDDY
+AI & Machine Learning Enthusiast
+Email: ariyan.reddy@example.com | GitHub: github.com/ariyan-ml | Portfolio: ariyan.dev
+
+OBJECTIVE:
+Enthusiastic AI/ML Developer with a strong foundation in Python, data analysis, and predictive modeling. Seeking a junior-level role to contribute to innovative AI solutions.
+
+EDUCATION:
+Bachelor of Technology in Computer Science
+XYZ Institute of Technology, Graduated 2024
+
+TECHNICAL SKILLS:
+- Languages: Python (Proficient), C++, SQL
+- Libraries: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+- Deep Learning: TensorFlow, Keras, basic understanding of Neural Networks
+- Tools: Jupyter Notebook, Git, VS Code, Anaconda
+- Databases: MySQL
+- Concepts: EDA, Regression, Classification, Clustering, Data Preprocessing
+
+PROJECTS:
+1. Sales Prediction App (Machine Learning)
+- Built a regression model using Scikit-Learn to forecast monthly sales for a retail chain.
+- Achieved an R-squared score of 0.88 through feature engineering and cross-validation.
+- Visualized trends using Matplotlib and Seaborn.
+
+2. Image Classifier (Deep Learning)
+- Developed a CNN model using TensorFlow/Keras to classify images of fruits.
+- Performed data augmentation to improve model accuracy to 92%.
+
+3. Portfolio Website
+- Designed a responsive personal portfolio using HTML, CSS, and some JavaScript.
+
+EXPERIENCE:
+Data Science Intern | DataFlow Analytics (Jan 2024 - June 2024)
+- Assisted in cleaning and preprocessing large datasets for the analytics team.
+- Automated report generation using Python scripts, saving 5 hours per week.
+- Built basic classification models using Logistic Regression and Random Forest.
+
+CERTIFICATIONS:
+- Machine Learning Specialization (Coursera - Andrew Ng)
+- Python for Data Science (IBM)
+- SQL Fundamentals (HackerRank)

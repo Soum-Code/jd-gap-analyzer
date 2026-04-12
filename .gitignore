@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+instance/
+.pytest_cache/
+.streamlit/
+*.csv
+jd_gap_analyzer_home_*.png
+verify_analyzer_ui_*.webp
+screenshot_verified_ui_*.webp
