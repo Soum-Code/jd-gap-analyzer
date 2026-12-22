@@ -4,13 +4,9 @@ Paste a job description, upload your resume, and see which of the required skill
 
 ## How it works
 
-```mermaid
-graph LR
-    A[Job description] --> C[Extract skills<br/>Llama 3.2 via Ollama]
-    B[Resume PDF] --> C
-    C --> D[Match by meaning<br/>all-MiniLM-L6-v2]
-    D --> E[Score, matched skills,<br/>missing skills, CSV]
-```
+1. **Extract** the skills from the job description and the resume with Llama 3.2, running in Ollama.
+2. **Match** them by meaning with `all-MiniLM-L6-v2`.
+3. **Show** the score, the matched and missing skills, and a CSV to download.
 
 Skills are matched by meaning rather than by exact words. A skill counts as matched when its cosine similarity to one of your skills is above 0.75. The score is the share of the job's skills that matched.
 
